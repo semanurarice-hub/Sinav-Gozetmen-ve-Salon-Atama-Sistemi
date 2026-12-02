@@ -1,1 +1,1 @@
-
+Veritabanı yedek dosyaları.
