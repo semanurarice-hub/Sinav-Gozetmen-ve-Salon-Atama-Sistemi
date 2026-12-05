@@ -1,0 +1,7 @@
+Use SinavGozetmenSalonAtamaDB
+Go
+CREATE TABLE Rol
+(
+RolID INT IDENTITY(1,1) PRIMARY KEY,
+RolAdi NVARCHAR(50) NOT NULL UNIQUE
+);

@@ -1,0 +1,9 @@
+CREATE TABLE Salon
+(
+    SalonID INT IDENTITY(1,1) PRIMARY KEY,
+    SalonAdi NVARCHAR(50) NOT NULL,
+    Bina NVARCHAR(100) NOT NULL,
+    Kat INT NOT NULL,
+    Kapasite INT NOT NULL,
+    AktifMi BIT NOT NULL DEFAULT 1
+);
