@@ -1,0 +1,30 @@
+﻿@model SinavGozetmenSalonAtamaSistemi.Models.GozetmenIzin
+
+@{
+    ViewData["Title"] = "Details";
+}
+
+<h1>Details</h1>
+
+<div>
+    <h4>GozetmenIzin</h4>
+    <hr />
+    <dl class="row">
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.GozetmenID)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.GozetmenID)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.IzinTarihi)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.IzinTarihi)
+        </dd>
+    </dl>
+</div>
+<div>
+    <a asp-action="Edit" asp-route-id="@Model?.IzinID">Edit</a> |
+    <a asp-action="Index">Back to List</a>
+</div>
